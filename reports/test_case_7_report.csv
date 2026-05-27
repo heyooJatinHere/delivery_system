@@ -1,0 +1,5 @@
+agent_id,packages_delivered,total_distance,efficiency,packages_delivered_list,is_best_agent
+A1,0,0.0,0,,False
+A2,1,37.66,37.66,P4,False
+A3,6,105.44,17.57,"P3,P6,P7,P8,P9,P10",True
+A4,3,61.28,20.43,"P1,P2,P5",False

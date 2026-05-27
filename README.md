@@ -9,7 +9,7 @@ This project simulates how delivery packages are assigned to agents from differe
 - Calculates travel distance using Euclidean distance
 - Updates the selected agent's location after delivery
 - Tracks packages delivered and total distance covered by each agent
-- Generates a JSON report for every test case
+- Generates JSON and CSV reports for every test case
 
 ## Project structure
 
@@ -46,7 +46,7 @@ delivery_system/
 3. `services/assignment.py` selects the nearest agent to the package's warehouse.
 4. `services/distance.py` calculates the distance between two points.
 5. `services/simulator.py` performs the package delivery simulation.
-6. `services/report_generator.py` creates and saves a report in the `reports/` folder.
+6. `services/report_generator.py` creates and saves JSON and CSV reports in the `reports/` folder.
 
 ## Input format
 
@@ -82,7 +82,7 @@ Notes:
 
 ## Output format
 
-After running the program, a report file is created in `reports/` for each test case.
+After running the program, JSON and CSV report files are created in `reports/` for each test case.
 
 Example:
 
@@ -106,6 +106,15 @@ Example:
 - `Package delivered`: list of delivered package IDs
 - `best_agent`: agent with the lowest distance-per-package ratio
 
+### CSV report columns
+
+- `agent_id`: delivery agent ID
+- `packages_delivered`: total packages delivered by the agent
+- `total_distance`: total distance covered by the agent
+- `efficiency`: average distance per delivered package
+- `packages_delivered_list`: delivered package IDs joined into one field
+- `is_best_agent`: `True` for the most efficient agent in that test case
+
 ## Requirements
 
 - Python 3.10 or newer recommended
@@ -123,7 +132,7 @@ This will:
 
 - read `test/test_case_1.json` to `test/test_case_10.json`
 - run the simulation for each test case
-- save output files in the `reports/` directory
+- save `.json` and `.csv` output files in the `reports/` directory
 
 ## How to run a single test case
 
