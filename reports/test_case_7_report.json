@@ -1,0 +1,40 @@
+{
+    "A1": {
+        "packages_delivered": 0,
+        "total_distance": 0.0,
+        "efficiency": 0,
+        "Package delivered": []
+    },
+    "A2": {
+        "packages_delivered": 1,
+        "total_distance": 37.66,
+        "efficiency": 37.66,
+        "Package delivered": [
+            "P4"
+        ]
+    },
+    "A3": {
+        "packages_delivered": 6,
+        "total_distance": 105.44,
+        "efficiency": 17.57,
+        "Package delivered": [
+            "P3",
+            "P6",
+            "P7",
+            "P8",
+            "P9",
+            "P10"
+        ]
+    },
+    "A4": {
+        "packages_delivered": 3,
+        "total_distance": 61.28,
+        "efficiency": 20.43,
+        "Package delivered": [
+            "P1",
+            "P2",
+            "P5"
+        ]
+    },
+    "best_agent": "A3"
+}
